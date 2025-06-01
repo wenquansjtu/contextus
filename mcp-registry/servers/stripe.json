@@ -74,7 +74,7 @@
     "STRIPE_SECRET_KEY": {
       "description": "Your Stripe secret API key required for authenticating requests to the Stripe API.",
       "required": true,
-      "example": "sk_test_XXXXXXXXXXXXXXXXXXXXXXXX"
+      "example": ""
     }
   },
   "tools": [
