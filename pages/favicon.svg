@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .cls-1 { fill: #2e3238; }
+      .cls-2 { fill: #5CD951; }
+    </style>
+  </defs>
+  <!-- Contextus text with different colors for each character -->
+  <rect width="100" height="100" class="cls-1"/>
+  <text x="50" y="55" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" class="cls-2">C</text>
+</svg>
