@@ -63,5 +63,5 @@ dev = [
     "pytest-asyncio>=0.26.0",
     "ruff>=0.11.4",
     "jsonschema>=4.23.0",
-    "openai>=1.72.0",
+    "openai>=2.34.0",
 ]
